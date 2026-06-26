@@ -14,10 +14,10 @@ Se consume la API pública y gratuita de Rick and Morty.
 
 #### Personajes — `/character`
 
-| Método | Endpoint | Descripción |
-|---|---|---|
-| GET | `/character` | Lista paginada de personajes |
-| GET | `/character/:id` | Detalle de un personaje por ID |
+| Método | Endpoint         | Descripción                    |
+| ------ | ---------------- | ------------------------------ |
+| GET    | `/character`     | Lista paginada de personajes   |
+| GET    | `/character/:id` | Detalle de un personaje por ID |
 
 **Filtro utilizado:** `name` — busca personajes por nombre.
 
@@ -31,15 +31,15 @@ GET https://rickandmortyapi.com/api/character?name=rick
 
 ## Stack técnico
 
-| Capa | Tecnología |
-|---|---|
-| UI | Flutter |
-| Estado | Riverpod 3 (`@riverpod`) |
-| Navegación | Navigator |
-| HTTP | Dio + contrato `HttpClient` |
-| Logging | TalkerDioLogger |
-| Modelos | freezed + json_serializable |
-| Code gen | build_runner |
+| Capa       | Tecnología                  |
+| ---------- | --------------------------- |
+| UI         | Flutter                     |
+| Estado     | Riverpod 3 (`@riverpod`)    |
+| Navegación | Navigator                   |
+| HTTP       | Dio + contrato `HttpClient` |
+| Logging    | TalkerDioLogger             |
+| Modelos    | freezed + json_serializable |
+| Code gen   | build_runner                |
 
 ---
 
